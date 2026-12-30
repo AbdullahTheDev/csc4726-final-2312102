@@ -1,0 +1,7 @@
+uid=1003(ali102) gid=1006(ali102) groups=1006(ali102),1004(sales102)
+uid=1004(sara102) gid=1007(sara102) groups=1007(sara102),1004(sales102)
+uid=1005(omar102) gid=1008(omar102) groups=1008(omar102),1005(hr102)
+uid=1006(zara102) gid=1009(zara102) groups=1009(zara102),1005(hr102)
+drwx------ 2 root root     4096 Dec 30 17:14 /srv/backups
+drwxrws--- 2 root hr102    4096 Dec 30 17:14 /srv/hr102
+drwxrws--- 2 root sales102 4096 Dec 30 17:14 /srv/sales102
