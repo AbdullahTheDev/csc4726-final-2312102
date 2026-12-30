@@ -1,0 +1,3 @@
+ls: cannot open directory '/srv/sales102': Permission denied
+total 4
+-rw-rw-r-- 1 ali102 sales102 33 Dec 30 17:18 target.txt
